@@ -41,6 +41,7 @@ v2 | Memory limits fixed | The game ran out of memory
 First builds | NVK shader compiler fix; identity texture swizzles; shadow update every frame | Black screen with sound (every pipeline failed to compile); skin and taxis drawn blue; shadows shaking
 
 Known issues
+
 • Driving in the city stays under 20 fps. The CPU is the limit there; v12 is the main attack on it.
 • One hospital interior drops to ~10 fps. The GPU is the limit even at 640x360, so the cost does not scale with resolution; v13 records a pass profile there to find it.
 • Textures near the player can load late. The 25 fps profile v2 gives streaming more memory and draws less of the far city.
